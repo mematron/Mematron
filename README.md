@@ -60,6 +60,7 @@ A sci-fi living illustration published on Steam. Not a game. A microscope interf
 
 * **Steam Store:** [Integument on Steam](https://store.steampowered.com/app/2138990/Integument/)
 * **DLC Expansion:** [Integument - Database Gates](https://store.steampowered.com/app/2139080/Integument__Database_Gates/)
+* **Credits:** Art, code, voiceovers, and music are all his own work.
 
 ### 3. SUKOSHI: Autonomous AI Agent
 
