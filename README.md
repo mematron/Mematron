@@ -60,7 +60,6 @@ A sci-fi living illustration published on Steam. Not a game. A microscope interf
 
 * **Steam Store:** [Integument on Steam](https://store.steampowered.com/app/2138990/Integument/)
 * **DLC Expansion:** [Integument - Database Gates](https://store.steampowered.com/app/2139080/Integument__Database_Gates/)
-- **SERIX:** the glyph alphabet of Integument, now an executable language (G16 profile). Run it and read the paper: [mematron.github.io/serix](https://mematron.github.io/serix/)
 * **Credits:** Story, art, code, animation, 3D models, voiceovers, and music are all his own work.
 
 ### 3. SUKOSHI: Autonomous AI Agent
@@ -68,6 +67,13 @@ A sci-fi living illustration published on Steam. Not a game. A microscope interf
 An experimental browser-based digital art piece exploring how an artificial entity learns and visualizes its own mind.
 
 * **Live App & Devlog:** [Run SUKOSHI on Itch.io](https://ardorlyceum.itch.io/sukoshi)
+
+### 4. SERIX
+
+A quantum computer language, drawn as glyphs. In Integument, my video game on Steam, SERIX is the language the quantum computers attached to the Nano Sphere Microscopes are programmed in. The published systems are classical experiments with it: morphological folding, which folds any text into a single composite glyph built from the letterforms themselves and unfolds it back exactly, and G16, a computational alphabet whose glyph geometry runs reversible operations on a 16 × 16 grid.
+
+-  **Site and folding tool:** [mematron.github.io/serix](https://mematron.github.io/serix)
+-  **White paper:** [Read it on the web](https://mematron.github.io/serix/white-paper.html)
 
 ---
 
