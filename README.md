@@ -70,7 +70,7 @@ An experimental browser-based digital art piece exploring how an artificial enti
 
 ### 4. SERIX
 
-A quantum computer language, drawn as glyphs. In Integument, my video game on Steam, SERIX is the language the quantum computers attached to the Nano Sphere Microscopes are programmed in. The published systems are classical experiments with it: morphological folding, which folds any text into a single composite glyph built from the letterforms themselves and unfolds it back exactly, and G16, a computational alphabet whose glyph geometry runs reversible operations on a 16 × 16 grid.
+A quantum computer language, drawn as glyphs. In Integument, my video game on Steam, SERIX is the language the quantum computers attached to the Nano Sphere Microscopes are programmed in. The published systems are classical experiments with it: PARAM-MICRO, where the studio folds up to 2,000,000 bytes of text into a single glyph from my Original Library, in microscopic offsets of its own outline, and unfolds it back exactly, and G16, a computational alphabet whose glyph geometry runs reversible operations on a 16 × 16 grid.
 
 -  **Site and folding tool:** [mematron.github.io/serix](https://mematron.github.io/serix)
 -  **White paper:** [Read it on the web](https://mematron.github.io/serix/white-paper.html)
