@@ -5,7 +5,7 @@
 Artist first. I build autonomous agents and creative tools.
 I have painted and programmed side by side since I wrote my first AI at 12, on a TI-99/4A, in 1982. I have built agent technology since 2000, from the NetSage agents at Finali to ARMINTA, my autonomous agent that runs 24/7.
 
-Portfolio: https://mematron.github.io/portfolio/ · Resume (PDF): https://mematron.github.io/portfolio/jason-german-resume-v56.pdf · LinkedIn: https://www.linkedin.com/in/mematron
+Portfolio: https://mematron.github.io/portfolio/ · Resume (PDF): https://mematron.github.io/portfolio/jason-german-resume-v57.pdf · LinkedIn: https://www.linkedin.com/in/mematron
 
 Open to opportunities in Creative Technology, Applied AI, Autonomous Systems and Research and Development. Remote, anywhere.
 
